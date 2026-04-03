@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Path Checker</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#DA291C">
+<style>
+body{background:#1a1a1a;color:#fff;font-family:system-ui;padding:20px}
+button{padding:10px 16px;font-size:16px}
+</style>
+</head>
+
+<body>
+<h1>🍟 Travel Path App</h1>
+<p>This is your Travel Path checklist app.</p>
+
+<button onclick="alert('App is running! Your full checklist code would be here.')">
+Test App
+</button>
+
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('service-worker.js');
+}
+</script>
+
+</body>
+</html>
